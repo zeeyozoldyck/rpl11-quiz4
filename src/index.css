@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+:root {
+  --dossier-bg: #f5eedc;
+  --dossier-dark: #2b2622;
+  --dossier-red: #8c2a2a;
+  --dossier-line: #c8bda7;
+  --dossier-text: #4a3e3d;
+  --dossier-muted: #837573;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #dfd5c0;
+  font-family: 'Courier Prime', Courier, monospace;
+  color: var(--dossier-text);
+  min-height: 100vh;
+}
+
+#root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 40px 20px;
+}

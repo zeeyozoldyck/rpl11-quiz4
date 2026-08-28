@@ -1,0 +1,379 @@
+.dossier-card {
+  background-color: var(--dossier-bg);
+  width: 100%;
+  max-width: 680px;
+  min-height: 800px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  position: relative;
+  box-sizing: border-box;
+  padding: 50px 40px 50px 70px;
+  border-radius: 4px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.dossier-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50px;
+  width: 1.5px;
+  background-color: #d09c9c;
+}
+
+.dossier-header {
+  margin-bottom: 30px;
+}
+
+.dossier-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: var(--dossier-muted);
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+.dossier-meta .file-number {
+  color: var(--dossier-red);
+}
+
+.dossier-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 36px;
+  color: var(--dossier-dark);
+  margin: 0 0 8px 0;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.dossier-subtitle {
+  font-style: italic;
+  color: var(--dossier-muted);
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.dossier-divider {
+  border: none;
+  border-top: 1px solid var(--dossier-line);
+  border-bottom: 1px solid var(--dossier-line);
+  height: 3px;
+  margin: 15px 0 30px 0;
+}
+
+.mode-selector {
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.mode-segmented {
+  background-color: rgba(200, 189, 167, 0.25) !important;
+  border: 1px solid var(--dossier-line) !important;
+  border-radius: 4px !important;
+  padding: 2px !important;
+}
+
+.mode-segmented .ant-segmented-item-selected {
+  background-color: var(--dossier-dark) !important;
+  color: var(--dossier-bg) !important;
+  border-radius: 2px !important;
+}
+
+.mode-segmented .ant-segmented-item {
+  color: var(--dossier-dark);
+  font-family: 'Courier Prime', monospace;
+  font-size: 12px;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+.dossier-form .ant-form-item {
+  margin-bottom: 24px !important;
+}
+
+.dossier-form .ant-form-item-label {
+  padding-bottom: 4px !important;
+}
+
+.dossier-form .ant-form-item-label > label {
+  font-family: 'Courier Prime', monospace !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  font-size: 12px !important;
+  color: var(--dossier-dark) !important;
+  letter-spacing: 0.5px !important;
+}
+
+.dossier-form .ant-form-item-label > label::after {
+  content: '' !important;
+}
+
+.dossier-form .ant-input,
+.dossier-form .ant-select-selector,
+.dossier-form .ant-picker {
+  background-color: transparent !important;
+  border: none !important;
+  border-bottom: 1.5px solid var(--dossier-line) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  font-family: 'Courier Prime', monospace !important;
+  font-size: 15px !important;
+  color: var(--dossier-dark) !important;
+  padding: 4px 0 !important;
+}
+
+.dossier-form .ant-input::placeholder {
+  color: #b0a695 !important;
+  font-style: italic;
+}
+
+.dossier-form .ant-select-selection-placeholder {
+  color: #b0a695 !important;
+  font-style: italic;
+  padding-inline-start: 0 !important;
+}
+
+.dossier-form .ant-select-selection-item {
+  padding-inline-start: 0 !important;
+}
+
+.dossier-form .ant-picker-input > input::placeholder {
+  color: #b0a695 !important;
+  font-style: italic;
+}
+
+.dossier-form .ant-input:focus,
+.dossier-form .ant-input-focused,
+.dossier-form .ant-select-focused .ant-select-selector,
+.dossier-form .ant-picker-focused {
+  border-bottom-color: var(--dossier-red) !important;
+}
+
+.dossier-form .ant-input-textarea-show-count::after {
+  font-family: 'Courier Prime', monospace !important;
+  font-size: 11px !important;
+  color: var(--dossier-muted) !important;
+  margin-top: 4px !important;
+  text-align: right;
+}
+
+.dossier-form .ant-form-item-explain-error {
+  font-family: 'Courier Prime', monospace !important;
+  font-size: 11px !important;
+  color: var(--dossier-red) !important;
+  margin-top: 4px !important;
+  text-transform: lowercase;
+}
+
+.dossier-form .ant-form-item-explain-error::before {
+  content: '— ';
+}
+
+.dossier-form .ant-checkbox-wrapper {
+  font-family: 'Courier Prime', monospace !important;
+  font-size: 13px !important;
+  color: var(--dossier-dark) !important;
+}
+
+.dossier-form .ant-checkbox-checked .ant-checkbox-inner {
+  background-color: var(--dossier-dark) !important;
+  border-color: var(--dossier-dark) !important;
+}
+
+.dossier-form .ant-checkbox-inner {
+  border-color: var(--dossier-line) !important;
+  border-radius: 2px !important;
+  background-color: transparent !important;
+}
+
+.dossier-btn-reset {
+  background-color: transparent !important;
+  border: 1px solid var(--dossier-dark) !important;
+  color: var(--dossier-dark) !important;
+  font-family: 'Courier Prime', monospace !important;
+  font-weight: bold !important;
+  text-transform: uppercase !important;
+  font-size: 13px !important;
+  border-radius: 2px !important;
+  height: 40px !important;
+  padding: 0 24px !important;
+  letter-spacing: 0.5px !important;
+  transition: all 0.2s ease !important;
+}
+
+.dossier-btn-reset:hover {
+  background-color: rgba(43, 38, 34, 0.05) !important;
+  border-color: var(--dossier-dark) !important;
+  color: var(--dossier-dark) !important;
+}
+
+.dossier-btn-submit {
+  background-color: var(--dossier-dark) !important;
+  border: none !important;
+  color: var(--dossier-bg) !important;
+  font-family: 'Courier Prime', monospace !important;
+  font-weight: bold !important;
+  text-transform: uppercase !important;
+  font-size: 13px !important;
+  border-radius: 2px !important;
+  height: 40px !important;
+  padding: 0 24px !important;
+  letter-spacing: 0.5px !important;
+  transition: all 0.2s ease !important;
+}
+
+.dossier-btn-submit:hover {
+  background-color: #423b36 !important;
+  color: var(--dossier-bg) !important;
+}
+
+.actions-container {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.recorded-stamp {
+  position: absolute;
+  top: 40px;
+  left: 80px;
+  border: 3px double var(--dossier-red);
+  color: var(--dossier-red);
+  font-family: 'Courier Prime', monospace;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 4px 10px;
+  text-transform: uppercase;
+  transform: rotate(-8deg);
+  border-radius: 2px;
+  opacity: 0.85;
+  letter-spacing: 1.5px;
+}
+
+.result-list {
+  margin-top: 20px;
+}
+
+.result-row {
+  display: flex;
+  flex-direction: column;
+  padding: 12px 0;
+  border-bottom: 1px dotted var(--dossier-line);
+}
+
+.result-label {
+  font-family: 'Courier Prime', monospace;
+  font-weight: bold;
+  font-size: 11px;
+  text-transform: uppercase;
+  color: var(--dossier-muted);
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.result-value {
+  font-size: 16px;
+  color: var(--dossier-dark);
+  min-height: 20px;
+}
+
+.result-bio-box {
+  margin-top: 15px;
+  padding: 12px 0;
+  border-bottom: 1px dotted var(--dossier-line);
+}
+
+.result-bio-value {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--dossier-dark);
+}
+
+.result-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 40px;
+}
+
+.dossier-btn-secondary {
+  background-color: transparent !important;
+  border: 1px solid var(--dossier-dark) !important;
+  color: var(--dossier-dark) !important;
+  font-family: 'Courier Prime', monospace !important;
+  font-weight: bold !important;
+  text-transform: uppercase !important;
+  font-size: 13px !important;
+  border-radius: 2px !important;
+  height: 40px !important;
+  padding: 0 24px !important;
+  letter-spacing: 0.5px !important;
+  transition: all 0.2s ease !important;
+}
+
+.dossier-btn-secondary:hover {
+  background-color: rgba(43, 38, 34, 0.05) !important;
+  border-color: var(--dossier-dark) !important;
+  color: var(--dossier-dark) !important;
+}
+
+.ant-select-dropdown {
+  background-color: var(--dossier-bg) !important;
+  border: 1px solid var(--dossier-line) !important;
+  border-radius: 2px !important;
+  font-family: 'Courier Prime', monospace !important;
+}
+
+.ant-select-item {
+  color: var(--dossier-dark) !important;
+}
+
+.ant-select-item-option-active {
+  background-color: rgba(200, 189, 167, 0.3) !important;
+}
+
+.ant-select-item-option-selected {
+  background-color: var(--dossier-dark) !important;
+  color: var(--dossier-bg) !important;
+}
+
+.ant-picker-dropdown {
+  font-family: 'Courier Prime', monospace !important;
+}
+
+.ant-picker-dropdown .ant-picker-panel-container {
+  background-color: var(--dossier-bg) !important;
+  border: 1px solid var(--dossier-line) !important;
+  border-radius: 2px !important;
+}
+
+.ant-picker-dropdown .ant-picker-cell {
+  color: var(--dossier-muted) !important;
+}
+
+.ant-picker-dropdown .ant-picker-cell-in-view {
+  color: var(--dossier-dark) !important;
+}
+
+.ant-picker-dropdown .ant-picker-cell-selected .ant-picker-cell-inner {
+  background-color: var(--dossier-dark) !important;
+  color: var(--dossier-bg) !important;
+  border-radius: 2px !important;
+}
+
+.ant-picker-dropdown .ant-picker-cell-today .ant-picker-cell-inner::before {
+  border-color: var(--dossier-red) !important;
+}
+
+.ant-picker-dropdown .ant-picker-header {
+  border-bottom: 1px solid var(--dossier-line) !important;
+}
+
+.ant-picker-dropdown .ant-picker-header button {
+  color: var(--dossier-dark) !important;
+}
